@@ -10,9 +10,9 @@ export const buscarPorCodigo = (codigo) => {
 
 export const guardar = (pedido) => {
     const stmt = db.prepare(`
-        INSERT INTO pedidos (codigo, cliente, categoria, cantidad, precio_unitario, total, codigo_despacho)
-        VALUES (@codigo, @cliente, @categoria, @cantidad, @precio_unitario, @total, @codigo_despacho)
-    `);
+    INSERT INTO pedidos (codigo, cliente, categoria, cantidad, precio_unitario, total, codigo_despacho)
+    VALUES (@codigo, @cliente, @categoria, @cantidad, @precio_unitario, @total, @codigo_despacho)
+  `);
     stmt.run(pedido);
     return pedido;
 };

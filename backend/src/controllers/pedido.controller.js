@@ -5,7 +5,8 @@ export const getPedidos = (req, res) => {
         const lista = pedidoService.listarPedidos();
         res.status(200).json(lista);
     } catch (error) {
-        res.status(500).json({ mensaje: 'Error al consultar pedidos' });
+        console.error('ERROR EN GET /pedidos:', error);
+        res.status(500).json({ mensaje: error.message });
     }
 };
 
@@ -14,6 +15,7 @@ export const postPedido = (req, res) => {
         const creado = pedidoService.registrarPedido(req.body);
         res.status(201).json(creado);
     } catch (error) {
-        res.status(400).json8({ mensaje: error.message });
+        console.error('ERROR EN POST /pedidos:', error);
+        res.status(400).json({ mensaje: error.message });
     }
 };

@@ -1,4 +1,4 @@
-import * as pedidoRepo from '../repositories/pedido.repo.js';
+import * as pedidoRepository from '../repositories/pedido.repository.js';
 
 export const listarPedidos = () => {
     return pedidoRepository.obtenerTodos();
