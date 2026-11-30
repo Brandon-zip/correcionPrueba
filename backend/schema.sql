@@ -5,5 +5,5 @@ CREATE TABLE IF NOT EXISTS pedidos (
     cantidad INTEGER NOT NULL CHECK(cantidad > 0),
     precioUnitario REAL NOT NULL CHECK(precio_unitario >= 0),
     total REAL NOT NULL,
-    codigo_despacho TEXT NOT NULL,
-);
+    codigo_despacho TEXT NOT NULL
+); 
